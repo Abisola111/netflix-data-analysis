@@ -46,12 +46,12 @@ Analyze Netflix’s catalog using Microsoft Excel to uncover patterns and insigh
 ---
 
 ### 4️⃣ Top Countries Producing Content
-*Insight:* The *USA* leads in Netflix content production, followed by *India* and the *UK*, highlighting global reach.
+*Insight:* The USA leads in Netflix content production, followed by *India* and the *UK*, highlighting global reach.
 
 ---
 
 ### 5️⃣ Popular Genres
-*Insight:* *Drama, **Comedy, and **International Movies* are the most frequent genres, showing Netflix’s focus on diverse global audiences.
+*Insight:* Drama, Comedy, and International Movies are the most frequent genres, showing Netflix’s focus on diverse global audiences.
 
 ---
 
